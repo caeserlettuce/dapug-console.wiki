@@ -1,12 +1,14 @@
 # console wiki
 
-this is for modding the console, which is not implemented yet, but will be soon (hopefully)
+*from Wikipedia, the FREE encyclopedia, that ANYONE can edit!!*
 
-it's an explanation of all the basic commands you can use for the console
 
-<br><br><br><br>
+> *(this page has no affiliation with wikipedia)*
 
-# commands
+<br><br>
+this page is essentially explaining things n stuff<br>(i promise i'll write a better explanation than that leter)<br>
+
+# modding
 
 here is a list of all the functions you can use
 
