@@ -10,7 +10,7 @@ this page is essentially explaining things n stuff<br>(i promise i'll write a be
 
 # modding
 
-here is a list of all the functions you can use
+here is a list of all the functions you can use for modding the console (when modding is implemented)
 
 ## displaying text
 
