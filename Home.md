@@ -42,7 +42,7 @@ this just adds a new line... theres nothing really more to it
 
 ### appending from a user
 
-this is the function that appends the "\user@dapug.lol>" message
+this is the function that appends the `user@dapug.lol` message
 
 ```javascript
 displayUser(message, user);
