@@ -1,9 +1,5 @@
-# modding
-
-here is a list of all the functions you can use for modding the console (when modding is implemented)
 
 ## displaying text
-
 
 ### basic text appending
 ```javascript
